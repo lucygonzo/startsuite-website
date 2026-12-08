@@ -22,27 +22,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
         <h2>Who this policy covers</h2>
         <p>This policy applies to visitors to start-suite.com and clients who use Brand HQ, including through connected third-party accounts such as Google Drive and Canva.</p>
 
-        <!-- ═══════════════════════════════════════════════════════════
-             ANALYTICS SECTION
-             Keep this section word for word per attorney approval.
-             Source: [ATTORNEY: paste approved analytics section here --
-             no approved text was found in the codebase at the time of
-             this draft. Replace this placeholder before publishing.]
-        ════════════════════════════════════════════════════════════════ -->
-        <div class="legal-section legal-section-pending">
-          <p class="legal-pending-label">Pending attorney review</p>
-          <h2>Analytics and tracking</h2>
-          <p>[ATTORNEY: insert approved analytics and tracking section here. The section should cover: what analytics tools are used (e.g. cookies, page-view tracking, session recording), what data is collected through those tools, the legal basis for collection, and how visitors can opt out.]</p>
-        </div>
-
-        <!-- ═══════════════════════════════════════════════════════════
-             CONNECTED ACCOUNTS
-             New section for Google Drive and Canva integrations.
-             Pending attorney review.
-        ════════════════════════════════════════════════════════════════ -->
-        <div class="legal-section legal-section-pending">
-          <p class="legal-pending-label">Pending attorney review</p>
-          <h2>Connected accounts</h2>
+        <h2>Connected accounts</h2>
           <p>Brand HQ by StartSuite lets clients connect third-party services, including Google Drive and Canva, to bring their existing assets into their brand system. This section explains exactly what we access, why, and what we do with it.</p>
 
           <h3>What we access</h3>
@@ -62,9 +42,6 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 
           <h3>How to disconnect</h3>
           <p>You can disconnect Google Drive or Canva at any time from your Brand HQ settings. When you disconnect, we stop syncing new data from that account. To request deletion of previously synced previews and metadata, email <a href="mailto:hello@start-suite.com">hello@start-suite.com</a>.</p>
-
-          <p>[ATTORNEY: review this section for completeness, accuracy, and compliance with applicable data protection law, including GDPR if relevant to our client base.]</p>
-        </div>
 
         <h2>Information you give us directly</h2>
         <p>When you fill out a contact form, request a spot, or book a call, we collect your name, email address, company name, and any details you include in your message. We use this to respond to you and, where you have agreed, to keep you informed about StartSuite.</p>
@@ -173,38 +150,9 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
   .legal-body a:hover {
     text-decoration: underline;
   }
-  .legal-section {
-    margin: 0;
-  }
-  .legal-section-pending {
-    border: 1px solid rgba(102, 7, 225, 0.25);
-    border-radius: var(--radius-md);
-    padding: 32px 36px;
-    margin: 48px 0;
-    background: rgba(102, 7, 225, 0.04);
-    position: relative;
-  }
-  .legal-section-pending .legal-body h2,
-  .legal-section-pending h2 {
-    margin-top: 0;
-    padding-top: 0;
-    border-top: none;
-  }
-  .legal-pending-label {
-    font-family: var(--mono);
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: #BE5CFF;
-    margin-bottom: 16px !important;
-  }
   @media (max-width: 600px) {
     .legal-page {
       padding: 120px 24px 80px;
-    }
-    .legal-section-pending {
-      padding: 24px 20px;
     }
   }
 </style>
