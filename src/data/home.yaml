@@ -86,6 +86,11 @@ brandHq:
   closing: "Most brands go stale, then rebrand. Yours should just keep getting sharper."
   cta: "See Brand HQ in action"
   href: "/brand-hq"
+  legal_note: "Brand HQ by StartSuite connects to the tools your team already uses. Read our"
+  legal_privacy_label: "Privacy policy"
+  legal_privacy_href: "/privacy"
+  legal_terms_label: "Terms of service"
+  legal_terms_href: "/terms"
 
 empowerment:
   header: "Your company. Your call. Our scaffolding."

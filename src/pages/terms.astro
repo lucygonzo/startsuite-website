@@ -1,14 +1,188 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import StubPage from '@/components/StubPage.astro';
 ---
 
 <BaseLayout
-  title="Terms of Service — StartSuite"
+  title="Terms of service — StartSuite"
   description="Terms of service for StartSuite engagements and the Brand HQ platform."
 >
-  <StubPage
-    title="Terms of Service"
-    blurb="Our terms of service are being finalized. Active engagements are governed by the Master Services Agreement signed at engagement kickoff. Reach out if you need a copy for review."
-  />
+  <section class="legal-page">
+    <div class="legal-inner">
+
+      <header class="legal-header">
+        <p class="legal-eyebrow">StartSuite</p>
+        <h1>Terms of service</h1>
+        <p class="legal-meta">Last updated: December 8, 2025 &nbsp;&middot;&nbsp; Contact: <a href="mailto:hello@start-suite.com">hello@start-suite.com</a></p>
+        <div class="legal-draft-notice">
+          <p>Draft -- pending attorney review. These terms are not yet legally effective. Active client engagements are governed by the Master Services Agreement signed at kickoff.</p>
+        </div>
+      </header>
+
+      <div class="legal-body">
+
+        <p>These terms govern your use of start-suite.com and the Brand HQ platform operated by StartSuite. By accessing or using our site or platform, you agree to these terms.</p>
+
+        <h2>Who we are</h2>
+        <p>StartSuite is a creative firm that provides brand strategy, design, and the Brand HQ platform to founders, operators, and their teams. [ATTORNEY: confirm legal entity name, jurisdiction of incorporation, and registered address.]</p>
+
+        <h2>Services covered</h2>
+        <p>These terms apply to:</p>
+        <ul>
+          <li>Your access to and use of start-suite.com</li>
+          <li>Your use of Brand HQ, including connected integrations such as Google Drive and Canva</li>
+          <li>Any free resources, tools, or content we make available through the site</li>
+        </ul>
+        <p>Paid engagement services are governed by the Master Services Agreement we sign with each client. Where those terms conflict with these, the Master Services Agreement controls.</p>
+
+        <h2>Your account</h2>
+        <p>To use Brand HQ, you will have credentials provided through StartSuite's client onboarding. You are responsible for keeping those credentials secure and for all activity that happens under your account. Tell us promptly if you think your account has been compromised.</p>
+        <p>[ATTORNEY: confirm whether we need registration terms, age requirements, and account suspension provisions here.]</p>
+
+        <h2>Acceptable use</h2>
+        <p>You agree not to:</p>
+        <ul>
+          <li>Use our platform for any unlawful purpose or in violation of these terms</li>
+          <li>Attempt to access, probe, or test the security of our systems without authorization</li>
+          <li>Scrape, copy, or systematically extract content from Brand HQ or start-suite.com</li>
+          <li>Use the platform to infringe on the intellectual property rights of any person</li>
+          <li>Interfere with the proper functioning of the platform</li>
+        </ul>
+
+        <h2>Your content and connected accounts</h2>
+        <p>When you connect Google Drive, Canva, or other services to Brand HQ, you are authorizing StartSuite to access the files and folders you select for the purpose of delivering the Brand HQ service. You represent that you have the right to share that content with us.</p>
+        <p>Your content remains yours. We do not claim ownership of any files, designs, or materials you bring into Brand HQ. For details on how connected account data is handled, see our <a href="/privacy">Privacy policy</a>.</p>
+
+        <h2>Intellectual property</h2>
+        <p>The start-suite.com website, the Brand HQ platform, and all associated design, code, copy, and trademarks are owned by StartSuite or its licensors. Nothing in these terms grants you a right to use the StartSuite name, logo, or trademarks without our prior written consent.</p>
+        <p>Work product created for you under a paid engagement belongs to you as specified in your Master Services Agreement.</p>
+        <p>[ATTORNEY: confirm whether any license grant to clients for platform access needs to appear here.]</p>
+
+        <h2>Privacy</h2>
+        <p>Your use of our platform is also governed by our <a href="/privacy">Privacy policy</a>, which is incorporated into these terms by reference.</p>
+
+        <h2>Disclaimers</h2>
+        <p>[ATTORNEY: insert standard disclaimer of warranties here, covering the platform being provided "as is," no guarantee of uninterrupted service, and no guarantee of fitness for a particular purpose.]</p>
+
+        <h2>Limitation of liability</h2>
+        <p>[ATTORNEY: insert limitation of liability provision here, covering cap on damages, exclusion of consequential and indirect damages, and any carve-outs.]</p>
+
+        <h2>Indemnification</h2>
+        <p>[ATTORNEY: insert indemnification clause covering user-generated content, misuse of the platform, and breach of these terms.]</p>
+
+        <h2>Termination</h2>
+        <p>We may suspend or terminate your access to Brand HQ if you breach these terms or if your engagement with StartSuite ends. Where required by our agreement with you, we will provide reasonable notice.</p>
+        <p>[ATTORNEY: confirm notice period and what happens to client data on termination.]</p>
+
+        <h2>Governing law and disputes</h2>
+        <p>[ATTORNEY: insert governing law and dispute resolution clause. Confirm jurisdiction, choice of law, arbitration vs. litigation preference, and venue.]</p>
+
+        <h2>Changes to these terms</h2>
+        <p>We may update these terms from time to time. We will post the revised version here with an updated date. If you continue using our platform after changes take effect, you accept the revised terms.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about these terms? Email us at <a href="mailto:hello@start-suite.com">hello@start-suite.com</a>.</p>
+
+      </div>
+    </div>
+  </section>
 </BaseLayout>
+
+<style>
+  .legal-page {
+    padding: 160px 48px 100px;
+    min-height: 80vh;
+  }
+  .legal-inner {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .legal-eyebrow {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--purple-light);
+    margin-bottom: 20px;
+  }
+  .legal-page h1 {
+    font-size: clamp(32px, 4vw, 52px);
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+    background: linear-gradient(160deg, #fff 30%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .legal-meta {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+  }
+  .legal-meta a {
+    color: var(--purple-light);
+    text-decoration: none;
+  }
+  .legal-meta a:hover {
+    text-decoration: underline;
+  }
+  .legal-draft-notice {
+    border: 1px solid rgba(102, 7, 225, 0.3);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    background: rgba(102, 7, 225, 0.05);
+    margin-bottom: 48px;
+  }
+  .legal-draft-notice p {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #BE5CFF;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .legal-body p {
+    font-size: 15px;
+    line-height: 1.78;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+  }
+  .legal-body ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+  }
+  .legal-body ul li {
+    font-size: 15px;
+    line-height: 1.78;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+  .legal-body h2 {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--text);
+    margin: 48px 0 12px;
+    padding-top: 48px;
+    border-top: 1px solid var(--border);
+  }
+  .legal-body h2:first-of-type {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+  }
+  .legal-body a {
+    color: var(--purple-light);
+    text-decoration: none;
+  }
+  .legal-body a:hover {
+    text-decoration: underline;
+  }
+  @media (max-width: 600px) {
+    .legal-page {
+      padding: 120px 24px 80px;
+    }
+  }
+</style>

@@ -86,6 +86,15 @@ const VARIANTS: Record<string, { bars: number[]; grid: number }> = {
     <div class="bhq-cta-row scroll-reveal">
       <a class="btn btn-primary btn-lg" href={brandHq.href}>{brandHq.cta} →</a>
     </div>
+
+    {brandHq.legal_note && (
+      <p class="bhq-legal-note scroll-reveal">
+        {brandHq.legal_note}{' '}
+        <a href={brandHq.legal_privacy_href}>{brandHq.legal_privacy_label}</a>
+        {' '}and{' '}
+        <a href={brandHq.legal_terms_href}>{brandHq.legal_terms_label}</a>.
+      </p>
+    )}
   </div>
 </section>
 

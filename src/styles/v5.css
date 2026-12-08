@@ -753,6 +753,9 @@
   margin:0;
 }
 .bhq-cta-row{display:flex;justify-content:center}
+.bhq-legal-note{text-align:center;font-size:12px;color:var(--text-dim);margin-top:20px}
+.bhq-legal-note a{color:var(--purple-light);text-decoration:none}
+.bhq-legal-note a:hover{text-decoration:underline}
 
 /* ── EMPOWERMENT STAKE ────────────────────────────────────────── */
 .emp-wrap{padding:140px 48px;position:relative}
