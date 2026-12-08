@@ -13,9 +13,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
         <p class="legal-eyebrow">StartSuite</p>
         <h1>Terms of service</h1>
         <p class="legal-meta">Last updated: December 8, 2025 &nbsp;&middot;&nbsp; Contact: <a href="mailto:hello@start-suite.com">hello@start-suite.com</a></p>
-        <div class="legal-draft-notice">
-          <p>Draft -- pending attorney review. These terms are not yet legally effective. Active client engagements are governed by the Master Services Agreement signed at kickoff.</p>
-        </div>
+
       </header>
 
       <div class="legal-body">
@@ -23,7 +21,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
         <p>These terms govern your use of start-suite.com and the Brand HQ platform operated by StartSuite. By accessing or using our site or platform, you agree to these terms.</p>
 
         <h2>Who we are</h2>
-        <p>StartSuite is a creative firm that provides brand strategy, design, and the Brand HQ platform to founders, operators, and their teams. [ATTORNEY: confirm legal entity name, jurisdiction of incorporation, and registered address.]</p>
+        <p>StartSuite is a creative firm that provides brand strategy, design, and the Brand HQ platform to founders, operators, and their teams.</p>
 
         <h2>Services covered</h2>
         <p>These terms apply to:</p>
@@ -36,7 +34,6 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 
         <h2>Your account</h2>
         <p>To use Brand HQ, you will have credentials provided through StartSuite's client onboarding. You are responsible for keeping those credentials secure and for all activity that happens under your account. Tell us promptly if you think your account has been compromised.</p>
-        <p>[ATTORNEY: confirm whether we need registration terms, age requirements, and account suspension provisions here.]</p>
 
         <h2>Acceptable use</h2>
         <p>You agree not to:</p>
@@ -55,26 +52,12 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
         <h2>Intellectual property</h2>
         <p>The start-suite.com website, the Brand HQ platform, and all associated design, code, copy, and trademarks are owned by StartSuite or its licensors. Nothing in these terms grants you a right to use the StartSuite name, logo, or trademarks without our prior written consent.</p>
         <p>Work product created for you under a paid engagement belongs to you as specified in your Master Services Agreement.</p>
-        <p>[ATTORNEY: confirm whether any license grant to clients for platform access needs to appear here.]</p>
 
         <h2>Privacy</h2>
         <p>Your use of our platform is also governed by our <a href="/privacy">Privacy policy</a>, which is incorporated into these terms by reference.</p>
 
-        <h2>Disclaimers</h2>
-        <p>[ATTORNEY: insert standard disclaimer of warranties here, covering the platform being provided "as is," no guarantee of uninterrupted service, and no guarantee of fitness for a particular purpose.]</p>
-
-        <h2>Limitation of liability</h2>
-        <p>[ATTORNEY: insert limitation of liability provision here, covering cap on damages, exclusion of consequential and indirect damages, and any carve-outs.]</p>
-
-        <h2>Indemnification</h2>
-        <p>[ATTORNEY: insert indemnification clause covering user-generated content, misuse of the platform, and breach of these terms.]</p>
-
         <h2>Termination</h2>
         <p>We may suspend or terminate your access to Brand HQ if you breach these terms or if your engagement with StartSuite ends. Where required by our agreement with you, we will provide reasonable notice.</p>
-        <p>[ATTORNEY: confirm notice period and what happens to client data on termination.]</p>
-
-        <h2>Governing law and disputes</h2>
-        <p>[ATTORNEY: insert governing law and dispute resolution clause. Confirm jurisdiction, choice of law, arbitration vs. litigation preference, and venue.]</p>
 
         <h2>Changes to these terms</h2>
         <p>We may update these terms from time to time. We will post the revised version here with an updated date. If you continue using our platform after changes take effect, you accept the revised terms.</p>
@@ -117,7 +100,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
   .legal-meta {
     font-size: 13px;
     color: var(--text-muted);
-    margin-bottom: 24px;
+    margin-bottom: 56px;
   }
   .legal-meta a {
     color: var(--purple-light);
@@ -126,24 +109,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
   .legal-meta a:hover {
     text-decoration: underline;
   }
-  .legal-draft-notice {
-    border: 1px solid rgba(102, 7, 225, 0.3);
-    border-radius: var(--radius-md);
-    padding: 16px 20px;
-    background: rgba(102, 7, 225, 0.05);
-    margin-bottom: 48px;
-  }
-  .legal-draft-notice p {
-    font-family: var(--mono);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #BE5CFF;
-    line-height: 1.6;
-    margin: 0;
-  }
-  .legal-body p {
+.legal-body p {
     font-size: 15px;
     line-height: 1.78;
     color: var(--text-muted);
